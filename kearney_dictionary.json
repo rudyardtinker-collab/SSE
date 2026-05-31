@@ -1,0 +1,925 @@
+{
+  "chessboard_levers": [
+    {
+      "id": 1,
+      "lever_name": "Demand Reduction",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 1,
+        "y_supply": 1
+      },
+      "academic_definition": "Demand reduction achieves savings by eliminating or minimising organisational demand from selected suppliers through objective analysis of whether any given purchase is truly justified. It questions whether air travel could be replaced by video-conferencing, whether paper use can be eliminated, or whether energy consumption can be reduced through behavioural standards. Core elements: establishing cost awareness and corresponding standards; improving and streamlining approval processes; making greater use of lower-cost substitutions; reducing the frequency of use; limiting the scope of requirements; reducing purchased quantities; and eliminating demand for certain products altogether.",
+      "strategic_action": "Audit every indirect spend category for genuine necessity before renewing supplier agreements. In an educational institution, challenge whether printed textbooks are still required when digital licences exist, whether all staff conference travel is justified when virtual attendance is possible, and whether office supply consumption can be metered per department using monitored dispensing logic—as demonstrated in the book's MRO vending-machine case. Conduct a structured demand review annually before each budget cycle, requiring cost-centre managers to justify continuation of each recurring spend category."
+    },
+    {
+      "id": 2,
+      "lever_name": "Compliance Management",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 1,
+        "y_supply": 2
+      },
+      "academic_definition": "Compliance management brings discipline to the use of negotiated framework agreements and preferred suppliers by documenting all procurement outside approved channels through non-compliance reports, and by configuring ordering processes that make non-compliant purchasing structurally difficult. Initial tolerances of up to 10% non-compliance are reduced toward zero over time. Success requires: clear communication of preferred suppliers to all users; ordering systems that prevent inadvertent non-compliance; user-friendly processes that encourage voluntary compliance; and positive and negative incentives for both product users and purchasers.",
+      "strategic_action": "Implement a preferred-supplier register for institutional categories such as IT equipment, stationery, printing, and catering. Configure the purchase-order system to require a contract reference before an order is approved. Publish regular non-compliance reports to budget holders. Apply the chemical company model: reduce the number of authorised temporary staffing and supply-teacher agencies from many to a vetted shortlist, with a central team managing all requisitions. Create a simple noncompliance reporting form for any off-contract purchases, reviewed monthly by the business manager."
+    },
+    {
+      "id": 3,
+      "lever_name": "Procurement Outsourcing",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 2,
+        "y_supply": 1
+      },
+      "academic_definition": "Procurement outsourcing transfers responsibility for sourcing specific categories—particularly indirect materials—to a third-party partner with significantly greater demand power and specialist expertise. The partner handles the full range of transaction-side activities: ordering, invoice reconciliation, supplier payment, contract optimisation, demand management, and master data administration. Implementation follows four phases: feasibility assessment comparing internal versus external costs, model definition including service agreement and process description, transition of processes and data, and ongoing performance monitoring with a continuous measurement mechanism.",
+      "strategic_action": "An institution or small school group that lacks negotiating power for IT hardware, consumables, or facility management services should evaluate whether a group purchasing organisation (GPO) or managed service provider can deliver better outcomes. For educational networks: joining a regional or national education purchasing consortium is a form of outsourcing the strategic sourcing function for categories such as broadband connectivity, software licences, or textbook procurement where individual schools have negligible leverage. Calculate internal procurement staff costs plus process costs and compare rigorously against the outsourcing provider's fee structure and the savings they can generate through bundling."
+    },
+    {
+      "id": 4,
+      "lever_name": "Sourcing Community",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 2,
+        "y_supply": 2
+      },
+      "academic_definition": "A sourcing community is a formal, long-term alliance among multiple organisations with individually low demand power who collaborate to aggregate volume, share procurement resources such as analysts and infrastructure, and pursue sophisticated strategies collectively. Unlike buying consortia, sourcing communities are permanent structures with defined governance, shared decision-making rules, and a single impartial leader communicating externally with one voice. They can achieve savings of 5-15%, and up to 50% in specific cases. Members should pursue a similar business philosophy and share similar expectations.",
+      "strategic_action": "A group of independent private schools or a network of language training institutions should formalise a sourcing community for categories such as digital learning platforms, insurance, maintenance services, and study-trip travel. Governance requires a shared procurement coordinator, defined sourcing principles, and clear decision rules. Austria's Federal Procurement Agency—cited in the book—is a direct institutional analogue: a government sourcing community pooling ministry demand. This model is directly replicable for a multi-school group or a consortium of universities. The community must be small and agile to remain effective; limit membership to organisations with genuinely aligned purchasing philosophies."
+    },
+    {
+      "id": 5,
+      "lever_name": "Contract Management",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 1,
+        "y_supply": 3
+      },
+      "academic_definition": "Contract management creates transparency across all existing supplier agreements and consolidates them into a single, accessible intranet repository to ensure every internal user can find, understand, and order from preferred contracts. Contracts must include group-wide access clauses, be hosted on a searchable platform with automatic update notifications, and include feedback mechanisms for procurement staff. Every purchase order must be linked to a valid contract reference before processing. The bank case study in the book reduced annual procurement costs by 10% through this mechanism—every PO blocked unless a contract number was entered.",
+      "strategic_action": "Build and maintain a centralised contract register for all school-group supplier agreements—covering IT licences, catering, insurance, and staffing agencies. Implement a purchase-order control requiring a valid contract number before any order is processed. Communicate contract updates to all budget holders via a monthly digest. For a multi-campus institution, this prevents individual campus managers from buying off-contract from local vendors at premium prices, leaking value from centrally negotiated deals. Even a simple shared Google Sheet or SharePoint folder organised by category constitutes a functional contract management system."
+    },
+    {
+      "id": 6,
+      "lever_name": "Closed Loop Spend Management",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 2,
+        "y_supply": 3
+      },
+      "academic_definition": "Closed loop spend management is an end-to-end approach that continuously monitors and eliminates all forms of value leakage across the procurement lifecycle—including imperfect spend transparency, demand management failures, user and supplier non-compliance, delayed payments, and unoptimised process costs. It uses machine learning, advanced data integration, and real-time dashboards to create a living spend cube tracking savings sustainability and identifying 'dirty tail spend' areas. Procurement must be granted both the information and the authority to act across the full value-creation process, from specification through to payment.",
+      "strategic_action": "Implement a spend analytics tool—even a well-structured spreadsheet or low-cost SaaS solution—that pulls purchase-order data across all spend categories, sites, and suppliers quarterly. Identify cases where payment terms are not being honoured, where early payment is being made without a cash discount, or where tail spend (small one-off purchases outside contracted channels) is accumulating. Link this to the compliance and contract management levers. For a multi-campus institution with ¥17-32M in annual spend, a quarterly spend-cube review can recover meaningful value from unmanaged tail categories that individually appear trivial but aggregate to 5-10% of total spend."
+    },
+    {
+      "id": 7,
+      "lever_name": "Mega Supplier Strategy",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 1,
+        "y_supply": 4
+      },
+      "academic_definition": "The mega supplier strategy makes transparent the true total volume of business transacted with a major supplier across all product groups, divisions, and sites, converting a fragmented many-to-many purchasing relationship into a consolidated one-to-one strategic dialogue at executive level. By demonstrating the full scale of mutual dependence, the buying organisation gains leverage it did not previously realise it had. The key step is determining mutual interests and presenting future business scenarios—ranging from total loss of the customer relationship to highly attractive growth—as the basis for a boardroom-level negotiation.",
+      "strategic_action": "An educational group purchasing learning management systems, HR software, IT infrastructure, and licensing from the same technology vendor across multiple products should map its total spend with that vendor before any individual contract renewal. Present this consolidated picture at a senior relationship meeting to negotiate a comprehensive enterprise agreement rather than piecemeal category contracts. The same logic applies to a publisher relationship where textbooks, digital platforms, and teacher resources are all bought separately from one supplier. Aggregating this data typically produces a number that surprises both parties and immediately shifts the negotiating dynamic."
+    },
+    {
+      "id": 8,
+      "lever_name": "Buying Consortia",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 2,
+        "y_supply": 4
+      },
+      "academic_definition": "Buying consortia are temporary, project-specific alliances among organisations—often competitors—that pool procurement volumes to secure supply, achieve better pricing, or access specialist know-how for a defined initiative. Unlike sourcing communities, they dissolve once the project ends. They operate on horizontal pooling principles, requiring consistent support for shared project goals rather than deep mutual trust. Governance involves internal or external networks of procurement managers who coordinate periodically throughout the project lifecycle, with responsibility for sub-projects distributed among specialist members.",
+      "strategic_action": "A group of international schools co-tendering for a major IT infrastructure refresh, a fleet of student buses, or a multi-year study-trip programme with an airline or hotel chain represents a natural buying consortium structure. Schools can form a temporary consortium for a specific academic-year procurement cycle—for example, all schools in a prefectural region jointly tendering for examination printing, uniforms, or sports equipment—then dissolve the arrangement after award. No long-term governance commitment required. The EU gas buying consortium cited in the book is the institutional analogue: a time-bounded alliance for a specific high-value procurement."
+    },
+    {
+      "id": 9,
+      "lever_name": "Bottleneck Management",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 1,
+        "y_supply": 5
+      },
+      "academic_definition": "Bottleneck management is a structured programme of short, medium, and long-term measures to prevent, detect early, and resolve supply bottlenecks for critical components or categories. Short-term actions include targeted programme management, emergency supplier switching (with development and testing resources focused on short-term approval), and daily supplier communication with delivery forecasts. Medium-term measures include parts substitution, supplier diversification, and new technology adoption. Long-term remedies include building additional qualified suppliers with identical capabilities, identifying suppliers that can be developed, and implementing dual sourcing for all critical items.",
+      "strategic_action": "Identify which supply categories would cause an operational crisis if disrupted—for an educational institution this might include: a monopoly LMS provider, a single-source examination printing vendor, a dominant staffing agency for specialist teachers, or a sole-supplier catering contractor. Map these risks and create contingency plans: pre-qualify a secondary supplier, establish minimum safety stock for critical materials, and build dual-source relationships wherever feasible. The chemicals de-bottlenecking case model—daily production plan transparency, minimum inventory levels maintained by both supplier and buyer, shared technical resources to address root causes—is directly applicable to any institution-critical supplier relationship."
+    },
+    {
+      "id": 10,
+      "lever_name": "Vertical Integration",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 2,
+        "y_supply": 5
+      },
+      "academic_definition": "Vertical integration involves acquiring or internally developing a capability previously supplied by an external vendor, with the primary objective of securing availability of scarce capacity or resources, reducing dependency on suppliers with high market power, or gaining technological competitive advantage. While previously out of favour due to capital market pressures for focus on core competencies, volatile markets have driven a selective renaissance of vertical integration as companies buy suppliers to control critical inputs. A critical complexity: acquiring a supplier also acquires its existing customers, potentially making the buyer a supplier to its own competitors.",
+      "strategic_action": "In an educational context, vertical integration means building in-house the capability currently sourced externally. Examples: developing an internal curriculum development team to reduce dependency on expensive external content providers; building an in-house IT support function to replace a monopoly managed-service provider; establishing a school-owned transportation fleet instead of relying on a single contractor. The investment calculus mirrors the iron ore mine case: at what point does the recurring margin paid to a dominant supplier justify the capital investment in internalising the function? The break-even analysis must include fully loaded internal costs, management overhead, and the cost of losing supplier market exposure."
+    },
+    {
+      "id": 11,
+      "lever_name": "Political Framework Management",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 1,
+        "y_supply": 6
+      },
+      "academic_definition": "Political framework management involves strategic lobbying, engagement with regulatory bodies, coordination with industry associations, and targeted media activity to shift the regulatory and competitive environment in favour of the buying organisation. It addresses supplier monopolies enabled by regulation, excessive market concentration through M&A, attempts by suppliers to establish proprietary standards, and oligopolistic pricing behaviour. Individual organisations have limited impact alone; the approach requires mobilising coalitions of similarly affected buyers. Successfully executed, this lever can shift the supply/demand balance more dramatically than any other strategy.",
+      "strategic_action": "Educational institutions dependent on a single dominant LMS or testing-platform vendor with a captive market position should engage collectively through industry associations to advocate for open standards and interoperability requirements—preventing vendor lock-in through regulatory means. Schools facing a dominant textbook publisher or single-source software provider can engage via their national school association to lobby for competitive procurement requirements in educational technology contracts, similar to how EU governments challenged China's rare earth export restrictions. The lever is slow but structurally powerful and represents the only route to sustainable relief from structural monopoly positions."
+    },
+    {
+      "id": 12,
+      "lever_name": "Intelligent Deal Structure",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 2,
+        "y_supply": 6
+      },
+      "academic_definition": "Intelligent deal structure involves drafting contracts with monopolistic or high-power suppliers that incorporate risk-sharing mechanisms—hedging instruments (swaps, caps, collars), capacity reservation clauses, rolling demand forecasts, and price escalation formulae—to secure supply certainty and budget predictability despite an adverse power position. The contract design compensates for the inability to change suppliers by constraining the supplier's pricing behaviour and ensuring capacity availability during periods of peak demand. Skillfully designed contracts can be a competitive factor of considerable importance when buying from monopolistic suppliers.",
+      "strategic_action": "When contracting with a dominant technology provider, LMS vendor, or sole-source testing platform, build multi-year contracts with: explicit price escalation caps tied to a published index (e.g. CPI or published software cost indices); service level guarantees with meaningful financial penalties; data portability clauses enabling switching at contract end; and volume-flex provisions allowing demand reduction without penalty. For energy procurement at a school campus, implement a multi-year contract with a collar structure (price floor and ceiling) to protect the budget against energy price volatility—analogous to the airline fuel hedging case. The goal: extract the maximum available certainty from the contract even when supplier power prevents a better commercial deal."
+    },
+    {
+      "id": 13,
+      "lever_name": "Core-Cost Analysis",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 1,
+        "y_supply": 7
+      },
+      "academic_definition": "Core-cost analysis is a zero-based product development method that strips away all accumulated features and costs to identify the absolute minimum functional requirements a product or service must fulfil, then rebuilds the specification from that foundation. Instead of incrementally reducing costs within existing specifications, it asks: what are the essential functions, and what would those cost under ideal manufacturing conditions? Results typically show costs of only 35% of the original (as in the industrial control unit case), with the achievable savings after necessary concessions for risk, customer requirements, and available production processes typically 20-30% below current costs.",
+      "strategic_action": "Apply core-cost analysis to any educational service or product that has accumulated specification complexity over years. An over-engineered school uniform specification can be redesigned from zero-base to identify the minimum functional requirements that dramatically expand the supplier pool. An IT hardware specification locked to a premium brand can be rebuilt around core functional requirements (processing speed, durability, connectivity) that qualify significantly cheaper alternatives. For a school reporting or assessment system, ask: what does this absolutely need to do to serve students and teachers effectively, before respecifying the software requirement? This zero-based discipline applied to a single major contract category can yield 20-40% savings."
+    },
+    {
+      "id": 14,
+      "lever_name": "Invention on Demand",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 2,
+        "y_supply": 7
+      },
+      "academic_definition": "Invention on demand is a systematic four-step methodology based on TRIZ (Theory of Inventive Problem-Solving) that generates alternative technical solutions to circumvent patent-protected or monopolistic suppliers. The process: (1) functional analysis breaking the technical system into elements with dependency mapping; (2) translation of the specific problem into a general scientific problem by systematically eliminating elements with lowest functional ranking; (3) algorithmic search across diverse fields of physics for general scientific solutions; (4) translation of general solutions into commercially viable specific alternatives, most of which can be separately patented. Projects typically yield dozens of viable alternatives within 3-4 months.",
+      "strategic_action": "When an educational institution is locked into a proprietary assessment platform, a specific e-learning authoring tool with high switching costs, or a single-vendor student information system, commission a structured alternative-solution process. This may involve engaging technology partners or academic computer science departments to develop open-source alternatives or standards-compliant substitutes. The automotive case model: even if the institution ultimately retains the incumbent supplier, having documented viable alternatives fundamentally changes the negotiating dynamic. The principle—systematically generating alternatives to a dependency rather than accepting monopoly pricing—is directly transferable: develop a working prototype of an alternative solution, then use it as a negotiation lever before deciding whether to deploy it."
+    },
+    {
+      "id": 15,
+      "lever_name": "Design for Sourcing",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 1,
+        "y_supply": 8
+      },
+      "academic_definition": "Design for sourcing addresses customer-caused supplier monopolies—situations where the buying organisation's own over-specific requirements have inadvertently created a single-source dependency. According to A.T. Kearney research, two-thirds of monopoly positions arise not from the supplier's technology but from the buyer's own specification choices. The solution requires cross-functional collaboration between procurement and technical teams to generalise specifications sufficiently to qualify multiple competing suppliers without sacrificing the end product's differentiating qualities. The crane manufacturer case illustrates the danger of allowing outsourced items to drift into proprietary dependency through specification capture.",
+      "strategic_action": "When procuring educational technology, curriculum materials, or facilities services, conduct a specification review before finalising any RFP to identify requirements that—by design or accumulated habit—can only be fulfilled by one vendor. Rewrite specifications around functional outcomes rather than proprietary standards: specify 'SCORM/xAPI-compliant e-learning content' rather than naming a specific authoring tool; specify 'network-managed wireless access points meeting IEEE 802.11ax' rather than a named brand. Apply this rigorously to all tender documents. Convene a cross-functional review including academic staff, IT, and procurement specifically to identify any specification elements that currently restrict competition, and challenge each one against its underlying functional justification."
+    },
+    {
+      "id": 16,
+      "lever_name": "Leverage Innovation Network",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 2,
+        "y_supply": 8
+      },
+      "academic_definition": "Leverage innovation network extends R&D capacity by systematically incorporating suppliers, customers, research institutes, academic partners, and other external organisations into a structured innovation process. An SME with 50 internal developers and 200 core suppliers multiplies its innovation bandwidth fivefold if each supplier deploys one developer on shared problems. Success requires: top-down driving of innovation as corporate strategy; clearly defined search fields; a culture receptive to external ideas; active pipeline management; systematic standardisation and reutilisation of innovations; and HR tools to integrate innovations. P&G's Connect and Develop network—cited in the book—is the canonical model.",
+      "strategic_action": "An educational institution can leverage its supplier network for innovation in curriculum delivery, student engagement technology, and facility design by inviting suppliers to propose solutions to defined pedagogical challenges rather than simply tendering against fixed specifications. Issue an annual innovation brief to education technology vendors: 'How can our students achieve B1 speaking fluency faster at lower cost?' Establish an annual 'Supplier Innovation Day' to invite pitches from the top 10-15 suppliers against institutional improvement priorities. This reframes the procurement relationship from transactional to collaborative, mirrors the P&G model, and is particularly relevant for institutions facing novel challenges such as AI-integrated assessment or blended learning design."
+    },
+    {
+      "id": 17,
+      "lever_name": "Product Benchmark",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 3,
+        "y_supply": 5
+      },
+      "academic_definition": "Product benchmark is a four-step method for identifying cost reduction opportunities for technically constrained products by sourcing and evaluating comparable products from competitors, then using these alternatives to challenge existing supplier specifications and pricing. Steps: (1) identify comparable competing products through interviews with sales, development, customers, and suppliers; (2) evaluate each product against functionality, technology, usability, and specification compliance; (3) invite bids simultaneously for existing products and identified alternatives, including new suppliers; (4) analyse results and prioritise by feasibility and savings potential. The counterweight case—cheaper steel-scrap-concrete alternative to traditional cast iron—illustrates opening unconsidered solution spaces.",
+      "strategic_action": "Apply product benchmarking to any educational supply category where current specifications appear unnecessarily constraining. If the school buys branded laboratory equipment, systematically source and evaluate equivalent alternatives from Asian manufacturers and invite simultaneous bids for the branded and unbranded alternatives. For e-learning platforms, benchmark the current LMS against two or three competitors on functional criteria, then use the results to drive a competitive negotiation with the incumbent. Present benchmark findings to the incumbent with the message: 'These alternatives meet our functional requirements at X% lower cost. We need you to match this pricing or we will transition.' Even without switching, the credible alternative typically achieves 10-20% price improvement."
+    },
+    {
+      "id": 18,
+      "lever_name": "Composite Benchmark",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 4,
+        "y_supply": 5
+      },
+      "academic_definition": "Composite benchmark sends a selection of competing products to multiple suppliers for independent component-level analysis and costing, producing a 'best of best' cost model that combines the lowest-cost solution for each component or process step from across all participating suppliers. The seven-step process: agree approach with suppliers (including motivating incentives); identify appropriate competing products; produce standardised cost-calculation sheets; have suppliers disassemble and analyse each product; evaluate and compare offers; identify savings at three levels (lowest price per product, lowest cost per reconfigured component, lowest production process cost); and implement target costs with individual supplier feedback.",
+      "strategic_action": "In educational procurement, composite benchmarking is applicable to complex, multi-component service packages. Send the institution's current ICT infrastructure specification to four or five qualified integrators and ask each to independently analyse and price each sub-system (networking, endpoints, server and cloud, support, licencing). Combining the best-of-best across providers generates a defensible target cost for use in negotiation with the preferred vendor or to validate a competitive switch. The wing mirror case achieves 27% aggregate savings across six components—a realistic benchmark for any complex multi-component managed IT or facility service contract renegotiation where component-level analysis has never been applied."
+    },
+    {
+      "id": 19,
+      "lever_name": "Complexity Reduction",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 3,
+        "y_supply": 6
+      },
+      "academic_definition": "Complexity reduction systematically maps the full range of product or service variants through structured variant trees—enriched with price, quantity, and warranty data—identifies opportunities to consolidate or eliminate redundant variants, develops a business case comparing savings against investment, and implements the simplification through cross-functional alignment across product management, sales, R&D, production, and procurement. The goal is to reduce the number of distinct items procured to increase volume per remaining variant. The US Navy case achieved over $2B in savings by rationalising 8,500 valve types and 600 circuit-breaker types using a 'focus quadrant' of high-commonality-potential items.",
+      "strategic_action": "Audit the number of distinct variants across major spend categories in the institution. IT hardware complexity hotspot: multiple models of laptops, tablets, and projectors bought by different departments without coordination. Textbook edition complexity: multiple editions of the same subject text across year groups or campuses. Stationery: dozens of pen types, paper grades, folder designs. Build a variant tree for each major category, identify the minimum number of variants needed to serve all legitimate functional requirements, then consolidate procurement around that reduced set. Even a 30% reduction in SKU count typically yields 15-20% cost improvement through volume concentration, plus significant reduction in inventory management and administrative complexity."
+    },
+    {
+      "id": 20,
+      "lever_name": "Process Benchmark",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 4,
+        "y_supply": 6
+      },
+      "academic_definition": "Process benchmark identifies and compares the costs of individual production or service-delivery steps rather than total product prices, enabling targeted negotiation on specific cost components where suppliers are above best practice. Suppliers submit itemised cost breakdowns for each process step alongside their total bids; the lowest cost per step across all bidders defines the best-practice benchmark. This enables procurement to negotiate processing costs directly with suppliers, and to build a best-practice cost database for pricing future variants. The India oil-well drilling case demonstrates how matching rig type to well characteristics through process benchmarking saves hundreds of millions by understanding the cost economics of each drilling process step.",
+      "strategic_action": "For service contracts where labour, materials, and overhead are bundled into a single daily or monthly rate—facility management, catering, IT support—require suppliers to submit itemised process cost breakdowns as part of the RFP. Compare the cost per cleaning hour, cost per meal, or cost per IT support ticket across bidders. Identify which components each supplier is above benchmark on, and negotiate specifically on those components rather than demanding an aggregate price reduction. This is particularly powerful for institutional service contracts in Japan where suppliers often resist blunt total price reductions but will engage substantively on specific cost driver discussions if presented with benchmarked comparisons."
+    },
+    {
+      "id": 21,
+      "lever_name": "Product Teardown",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 3,
+        "y_supply": 7
+      },
+      "academic_definition": "Product teardown involves completely disassembling a product—including competitors' equivalents—into every constituent component, precisely labelling each part and identifying its supplier, comparing dimensions, materials, weight, and design approaches, analysing technical improvement possibilities, and costing the implications of modifications. Developed by Japanese manufacturers in the 1960s to understand European products, it enables identification of the best solutions employed by competitors and the cost implications of adopting them. The washing machine case reduced material costs by $20M across 60 components, including a drum weight reduction from 1.3kg to 0.8kg based on competitive benchmarking.",
+      "strategic_action": "For educational institutions procuring physical products with high per-unit costs—laboratory equipment, furniture, sports equipment, AV hardware—conduct a structured teardown of the current specification against two or three competing products. Document material composition, component count, weight, and build quality. Use the findings to challenge current specifications (are all features necessary?), identify substitutable components, and present suppliers with evidence-based cost reduction targets. For a school procuring science lab benches or classroom furniture at scale, a single teardown exercise comparing three competing products can reveal 15-25% cost reduction potential and provide a defensible specification baseline for the next tender."
+    },
+    {
+      "id": 22,
+      "lever_name": "Functionality Assessment",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 4,
+        "y_supply": 7
+      },
+      "academic_definition": "Functionality assessment is a structured five-step value analysis method that attributes costs to individual product functions and classifies each as basic, critical, supporting, or non-supporting. Step 1: identify all product subsystems and their functions. Step 2: name each function with an active verb and measurable noun (e.g. 'Prevents corrosion', 'Positions parts'). Step 3: classify each function. Step 4: value cost-function ratios on an evaluation sheet linking part, function, and cost. Step 5: identify improvements, noting that non-supporting functions offer the highest savings potential. The Ford Mustang example demonstrates how aggressive removal of non-supporting functions enables a premium-branded product at a mass-market price point.",
+      "strategic_action": "Apply functionality assessment to any complex educational procurement where specifications have accreted over years without challenge. Before renewing a school management information system contract, map every feature against functional classification: which features are basic (attendance recording, grade entry), critical (examination management, parent communication), supporting (analytics dashboards), and non-supporting (legacy report formats no one uses). Use this to strip non-supporting features from the specification, broadening the eligible supplier pool and reducing cost. Also applicable to uniforms, lab equipment, and printed materials where feature creep has progressively increased cost without proportionate benefit to students or staff."
+    },
+    {
+      "id": 23,
+      "lever_name": "Design for Manufacture",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 3,
+        "y_supply": 8
+      },
+      "academic_definition": "Design for manufacture is a systematic four-step method for redesigning products or services to minimise production cost without compromising customer-facing quality: (1) analyse detailed manufacturing cost structure to identify major cost blocks; (2) generate a cost driver tree identifying the source of each cost; (3) develop lower-cost design recommendations; (4) implement the revised design with cost validation. Five critical success factors: start only after a detailed cost structure is in place; closely involve suppliers in the design process; ensure all departments understand each other's needs and constraints; quickly drop ideas irrelevant to cost cutting; and ensure customer service is not affected in perception or scope.",
+      "strategic_action": "In an educational context, 'design for manufacture' translates to 'design for deliverability'. When commissioning bespoke educational content, learning materials, or facilities fit-outs, involve potential suppliers in the design phase before specifications are finalised. Ask: how would you produce this most cost-effectively? The answer frequently reveals that small specification changes—different paper stock, a modular furniture system, a templated content format rather than fully bespoke—dramatically reduce cost without affecting the pedagogical outcome. The gearbox case—replacing milling with stamping to achieve 15% cost reduction—is analogous to a school accepting slightly lower print resolution on learning materials in exchange for significant savings on printing costs."
+    },
+    {
+      "id": 24,
+      "lever_name": "Specification Assessment",
+      "quadrant": "Change Nature of Demand",
+      "demand_power": "Low",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 4,
+        "y_supply": 8
+      },
+      "academic_definition": "Specification assessment subjects established product or service specifications to a critical cross-functional review—incorporating engineers, production experts, controllers, buyers, and suppliers in a structured workshop—to identify requirements no longer justified by current conditions, superseded by new materials or technologies, or accumulated without business rationale. The process is enhanced by expressive bidding techniques that solicit market-driven specification alternatives before the workshop, providing commercial context to technical decisions. The pharmaceutical flexible film case identified 30%+ savings potential by rationalising 1,781 SKUs across 37 production sites through a combined expressive-bidding and workshop approach.",
+      "strategic_action": "Convene a cross-functional specification review workshop before any major contract renewal. Invite the incumbent and two challenger suppliers to submit alternative specification proposals as pre-workshop input via a structured RFS (request-for-solution). Review: are all current requirements genuinely necessary? Which tolerances, brand requirements, or service levels could be relaxed without affecting outcomes? For educational institutions renewing contracts for uniforms, textbooks, IT hardware, or facility services, this process routinely reveals 15-30% cost reduction potential hidden in unnecessarily tight or outdated specifications. Document the workshop outcomes as revised specifications that form the basis of the new competitive tender."
+    },
+    {
+      "id": 25,
+      "lever_name": "Global Sourcing",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 5,
+        "y_supply": 1
+      },
+      "academic_definition": "Global sourcing systematically identifies and qualifies the most competitive suppliers worldwide rather than defaulting to geographically proximate vendors. Research confirms that German companies still predominantly use German suppliers, and French companies French suppliers—producing suboptimal outcomes. Core elements: utilisation of worldwide supplier databases and directories (it is not unusual to send inquiries to 5,000 or more suppliers for a single product group), RFI and tender documents in clear international English, cultural openness to non-domestic suppliers, and a professional qualification and logistics management process. The GM/Opel model—cited as the first global sourcing project—demonstrates granting procurement a board-level seat and breaking traditional supplier relationships systematically.",
+      "strategic_action": "For an international school in Japan sourcing IT hardware, educational resources, laboratory equipment, or specialist materials, actively tender to qualified Asian manufacturers—Taiwanese, South Korean, and mainland Chinese suppliers—rather than defaulting to Japanese or Western brands. Use Alibaba, global supplier directories, and education trade shows to build an initial supplier list, then run a structured RFI/RFP process in English. Even for a relatively small institutional buyer, global sourcing of commodity-type educational supplies can yield 20-40% cost advantages over domestic procurement. The GM/Opel model—using international competition to pressure incumbents—is directly applicable: the goal is not necessarily to switch suppliers but to create credible competitive pressure."
+    },
+    {
+      "id": 26,
+      "lever_name": "Make or Buy",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 6,
+        "y_supply": 1
+      },
+      "academic_definition": "Make or buy analysis systematically evaluates whether activities currently performed in-house should be outsourced, or external activities internalised, based on two criteria: strategic importance (proprietary technology or high customer value) and operative performance (process reliability, service quality, fault rates). Competitiveness is assessed on cost efficiency (requiring costing honesty—fully loaded internal costs including overhead) and potential for cost improvement. The sporting goods company case found internal hourly rates 50% below external agency rates, justifying insourcing 20 additional creative staff and reducing agency management fees by 50%.",
+      "strategic_action": "Evaluate all in-house educational service functions against external market alternatives, and vice versa. Key institutional questions: Is internal curriculum development more cost-effective than licensing commercially developed content? Is an in-house IT support team more cost-effective than a managed service provider? Is an internal admissions team more efficient than using an external recruitment agency? Apply rigorous costing honesty: include management overhead, training costs, and staff turnover costs in the internal cost calculation. The 50% hourly-rate advantage the sports company found in-house is frequently replicated in educational contexts—but only emerges when internal costs are calculated without the distortion of arbitrary internal transfer pricing."
+    },
+    {
+      "id": 27,
+      "lever_name": "Supplier Market Intelligence",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 5,
+        "y_supply": 2
+      },
+      "academic_definition": "Supplier market intelligence is the systematic gathering, analysis, and application of information on both existing and potential new suppliers as a core strategic procurement capability. It covers: internal data (spend trends, price evolution, quality metrics, delivery performance, innovation contributions); external data on existing suppliers (credit ratings, press coverage, M&A activity); and external intelligence on new suppliers (attending trade fairs, using supplier databases, establishing international sourcing offices). The goal is a structured supplier database—analogous to CRM in sales—that enables proactive identification of better alternatives rather than reactive supplier switching under supply stress.",
+      "strategic_action": "Maintain a live supplier intelligence database for every major spend category. For IT hardware, track global market entrants and pricing trends in Taiwanese and South Korean markets annually. For facility services, maintain a rolling shortlist of qualified cleaning, catering, and maintenance contractors beyond the current incumbent. For educational content, monitor new entrant digital platforms and assess them against the institution's functional requirements. Attend relevant trade fairs and education technology conferences as intelligence-gathering exercises, not just relationship events. A buyer who only knows their incumbents has no negotiating leverage. The institution's supplier intelligence map should be reviewed and updated at least annually as part of the category strategy process."
+    },
+    {
+      "id": 28,
+      "lever_name": "RFI/RFP Process",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 6,
+        "y_supply": 2
+      },
+      "academic_definition": "The RFI/RFP process is a structured two-stage tendering methodology: a concise, checkbox-based request for information (RFI) sent to the maximum possible number of potential suppliers—serving both an information-gathering and a competitive-signal function—followed by detailed requests for proposal (RFP) to a qualified shortlist. Key principles: make the RFI as simple as possible to maximise response rates; make the RFP supplier-friendly and technically complete; provide written feedback to all participants within a short timeframe; ensure excluded suppliers participate in future cycles. The truck maker case achieved 12% savings on $350M spend in Wave 1 by following this process rigorously across five procurement waves.",
+      "strategic_action": "Formalise every significant purchase above a defined threshold through a structured RFI/RFP process rather than direct negotiation with a preferred vendor. For an institution renewing a major contract—LMS, catering, facility management, IT infrastructure—send a brief RFI to a wide market list including international suppliers, qualify a shortlist of four to six respondents, then issue a detailed RFP with precise specification, evaluation criteria, and timeline. The act of sending the RFI alone typically produces an immediate price improvement from the incumbent, who recognises that competitive alternatives are being investigated. Provide written feedback to all unsuccessful bidders to ensure they participate in the next cycle and improve their proposals."
+    },
+    {
+      "id": 29,
+      "lever_name": "LCC Sourcing",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 5,
+        "y_supply": 3
+      },
+      "academic_definition": "Low-cost country (LCC) sourcing targets suppliers in countries with structurally lower factor costs as a primary cost reduction strategy. Manufacturing costs in China average 50% below Western Europe. Success requires: attractive volume aggregation to interest LCC suppliers; rigorous supplier identification (initial contact in writing in the local language, followed immediately by phone follow-up); face-to-face relationship-building visit at top management level; in-country procurement presence or agent for ongoing quality and operational management; and cultural adaptation by both parties. The India adhesive case demonstrated 30-40% savings with comparable quality plus an unexpected formulation innovation from the supplier.",
+      "strategic_action": "For an international school in Japan, LCC sourcing is directly applicable to physical goods: sports equipment, science laboratory consumables, printed materials, furniture, and IT peripherals. Aggregate institutional volume across all campuses to reach the threshold that interests Taiwanese, Chinese, or South Korean suppliers. Engage a Japan-based trading company or sourcing agent with Chinese or Taiwanese language capability to manage the initial qualification and relationship-building process. The key discipline: never accept the first offer from an LCC supplier—negotiate aggressively, build the relationship through an in-person senior visit, and establish an in-country quality management protocol before awarding volume."
+    },
+    {
+      "id": 30,
+      "lever_name": "Bestshoring",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 6,
+        "y_supply": 3
+      },
+      "academic_definition": "Bestshoring is a comprehensive multi-criteria evaluation of the optimal sourcing location for a product or service, considering not just cost but also service quality, productivity, cultural proximity, language capability, warranty access, and political risk. It distinguishes between onshore (home region, similar cost structure), nearshore (geographically close, significantly lower cost), and offshore (geographically distant, lowest cost) options. The German bank case chose Czech Republic over India for German-language graphics editing—a nearshore solution that halved total costs while securing language-qualified staff unavailable in purely lowest-cost markets. Purely cost-driven offshoring decisions that ignore these other factors routinely disappoint.",
+      "strategic_action": "For an international school sourcing services that can be delivered remotely—curriculum development support, learning material design, administrative back-office functions, technology support—conduct a bestshoring analysis before defaulting to a Japanese or Western provider. Evaluate Filipino suppliers for English-language content development and administrative support: typically 60-70% lower cost than Japan with strong English-language capabilities and education-sector experience. Evaluate Vietnamese or Sri Lankan suppliers for technical content production. Apply the German bank framework: assess cost, quality, timezone overlap, language fit, cultural adaptability, and risk systematically before selecting a sourcing location. Nearshore solutions—which balance cost savings with manageable operational complexity—frequently outperform pure offshore decisions."
+    },
+    {
+      "id": 31,
+      "lever_name": "Reverse Auctions",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 5,
+        "y_supply": 4
+      },
+      "academic_definition": "Reverse auctions are competitive online or parallel negotiation events where multiple pre-qualified suppliers bid simultaneously against each other, with prices decreasing in real time until the auction closes. Different auction formats suit different contexts: British (open descending bids), Japanese (automatic round-by-round price reduction with supplier confirmation), Dutch (ascending automatic price, supplier presses buzzer to accept). Key design decisions: timing relative to preliminary negotiations; number of participants (maximum 20 for efficient completion); pricing structure (basket versus individual items); duration (minimum 30 minutes, maximum two hours). Specifications must be fully locked before running the auction.",
+      "strategic_action": "Use reverse auctions for highly commoditised, well-specified categories where multiple qualified suppliers exist and price is the dominant evaluation criterion. Suitable educational categories: stationery, printed materials, generic IT consumables, commodity software licences, food ingredients for catering, and cleaning supplies. Ensure specifications are locked before the auction—specification ambiguity invalidates the process. Even a simple parallel negotiation structure (three suppliers negotiating simultaneously with round-by-round price feedback) produces the reverse auction dynamic without requiring a technology platform, making it practical for smaller institutions. The automaker case study conducted 1,300 reverse auctions across $17B in spend using auctions as a standard tool, not a special event."
+    },
+    {
+      "id": 32,
+      "lever_name": "Expressive Bidding",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 6,
+        "y_supply": 4
+      },
+      "academic_definition": "Expressive bidding allows suppliers to submit conditional 'if-then' bids where a price reduction for one item or lot is contingent on being awarded another simultaneously. An algorithmic optimisation tool processes all conditional offers to identify the maximum possible total savings. The method exploits suppliers' natural preference to offer discounts in exchange for volume certainty across a broader scope. The freight procurement case demonstrates 4-8% incremental savings over conventional non-expressive approaches, reducing active carrier count from 367 to 62 while capturing $17M in savings by allowing carriers to express regional network strength through conditional bids.",
+      "strategic_action": "Apply expressive bidding when tendering packages of related categories or across multiple sites simultaneously. Example: a school group tendering facility management, catering, and cleaning together, or tendering IT services across three campuses in one event. Structure the RFP to allow suppliers to submit conditional pricing: 'If we are awarded campuses A and B, our price per site is X; if only one campus, price is Y.' Use a spreadsheet optimisation to evaluate all conditional bids and identify the award scenario with the maximum total savings. This approach is particularly powerful when the institution has a portfolio of related spend that suppliers would prefer to win as a bundle, creating natural competitive dynamics around bundling versus unbundling."
+    },
+    {
+      "id": 33,
+      "lever_name": "Total Cost of Ownership",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 5,
+        "y_supply": 6
+      },
+      "academic_definition": "Total cost of ownership (TCO) is a holistic framework that identifies and quantifies all costs arising from the purchase, utilisation, maintenance, and ultimate disposal of a product or service—not just the purchase price. It encompasses non-recurring costs, production costs, transport, complexity costs, operating costs, and administrative costs. Particularly valuable for capital goods, complex service contracts, and any category where hidden costs dwarf the headline price. The Russian oil pump case demonstrates how buying a more expensive pump with dramatically better mean time between failures produces far lower TCO than the cheaper alternative—and is actually the superior procurement decision.",
+      "strategic_action": "Mandate TCO analysis for any educational procurement decision above a material threshold. For a laptop purchase decision, TCO must include: device cost, configuration and deployment time, warranty and repair costs over the expected lifespan, IT support hours consumed, battery replacement, and disposal cost. A cheaper device with higher failure rates and more intensive IT support will frequently have a significantly higher TCO than a premium device. For service contracts, include transition costs, training costs, and the risk of service disruption and quality degradation in the TCO model alongside the contracted fee. A simple TCO model on a single IT procurement decision has frequently shifted the award from the apparently cheapest supplier to the one with the best total cost economics."
+    },
+    {
+      "id": 34,
+      "lever_name": "Leverage Market Imbalances",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 6,
+        "y_supply": 6
+      },
+      "academic_definition": "Leverage market imbalances involves systematically monitoring supplier markets for temporary capacity surpluses, regional pricing disparities, currency fluctuations, or demand-supply mismatches that can be exploited for procurement advantage. Core monitoring indicators: national price indices for material groups, capacity utilisation figures for specific industries, exchange rates, and industry demand forecasts. The tramcar case demonstrates using awareness of Eastern European shipyard overcapacity—caused by Asian competition—to prevent a 20% price increase from a capacity-constrained Western European supplier. Even without immediately switching, the credible announcement that alternative suppliers were available proved sufficient.",
+      "strategic_action": "Monitor macro-market conditions for major educational spend categories. For IT hardware: watch global memory supply and demand cycles—component price movements are predictable from industry capacity announcements and hedgeable with forward purchasing. For study-trip travel and accommodation: track airline and hotel capacity utilisation seasonally and book during low-demand periods with firm-commitment contracts. For construction and facility works: track building industry capacity utilisation to time major campus projects during contractor downswings. For energy: monitor forward market pricing and time contract renewals strategically. A school business manager who understands current supplier market dynamics has leverage; one who negotiates without this context does not."
+    },
+    {
+      "id": 35,
+      "lever_name": "Cost-Based Price Modeling",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 7,
+        "y_supply": 1
+      },
+      "academic_definition": "Cost-based price modeling builds a detailed bottom-up cost model of a product or service by mapping each value-adding step in the production or delivery process and calculating a target cost per unit using key cost drivers: raw materials (weight, scrap rate, cost per kg), direct labour (man hours, cycle time, units per hour), equipment (value, depreciation, utilisation), indirect materials, and overhead. The model enables fact-based negotiation by identifying precisely where a supplier's quoted price deviates from theoretical best practice at the process-step level. The PC manufacturer case achieved 10-20% material cost reduction and 40% labour productivity targets through this method.",
+      "strategic_action": "Develop cost-based price models for the highest-spend service categories in institutional procurement. For a catering contract, model the cost per meal: food ingredient costs (linked to commodity indices), labour hours per meal, equipment amortisation, overhead, and a reasonable margin. Use this to challenge supplier pricing and negotiate against a fact-based target rather than an arbitrary percentage reduction. For IT managed services, model cost per ticket, cost per seat, and overhead structure using benchmarked labour rates. Even a simplified version of this model—which requires one to two weeks to develop for a major category—gives procurement a fundamentally stronger negotiating position than cost-blind negotiation. Visit the supplier's facility to validate key model assumptions where possible."
+    },
+    {
+      "id": 36,
+      "lever_name": "Cost-Regression Analysis",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 8,
+        "y_supply": 1
+      },
+      "academic_definition": "Cost-regression analysis uses multivariate linear regression to identify the technical or service-level parameters that statistically explain price variation across a portfolio of similar items, enabling calculation of a target price for any given specification. The method requires: sufficient specification complexity; adequate variation across the sample; and a minimum of approximately 40 comparable items. Weighting coefficients for each parameter (p = a0 + a1x1 + a2x2 + ... + amxm) are calculated to minimise residual variance. The PCB case achieved 11-17% average savings potential within two months and enabled ongoing target pricing for new product variants, with individual supplier feedback on relative cost position delivered transparently.",
+      "strategic_action": "Apply cost-regression analysis to IT hardware procurement where the institution buys multiple laptop or tablet variants across different specifications. Collect all current prices alongside technical parameters (processor speed, RAM, storage capacity, display size, weight, warranty period). Run a linear regression to identify which parameters drive price and by how much. Use the model to identify 'price oases'—items where the current supplier is charging significantly above the regression line—as negotiation targets, and provide each supplier with individualised feedback showing their position relative to the modelled benchmark. For educational technology procurement at scale (100+ devices per year), this approach consistently identifies 10-15% savings against a statistically defensible benchmark."
+    },
+    {
+      "id": 37,
+      "lever_name": "Linear Performance Pricing",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 7,
+        "y_supply": 2
+      },
+      "academic_definition": "Linear performance pricing identifies the single dominant cost driver for a product category and uses a proportional calculation—a rule of three—to derive target prices for each item based on that driver. Suited for simple components where one cost driver dominates (weight for steel parts, metres for cable, area for printed materials). The method requires correlation analysis to confirm which candidate cost driver has the highest statistical correlation to price before application. It is unsuitable for complex multi-step products where cost-regression analysis is more appropriate. The automotive supplier case used cross-sectional area of the casting mold rather than weight as the dominant driver, identifying 14% average savings (up to 40% in individual cases).",
+      "strategic_action": "Apply linear performance pricing to volume-purchased consumable categories where a single cost driver dominates. Examples for educational institutions: cleaning chemicals (price per litre scaled by active ingredient concentration); paper (price per ream scaled by grammage and sheet count); food ingredients (price per kilogram scaled to commodity price index); printed materials (price per unit scaled by number of pages and paper weight). Build a simple linear price model using historical procurement data, apply it to current supplier pricing, and challenge any significant deviations. For any category with a clear physical cost driver, this model will routinely expose 10-20% overpricing in a supplier's portfolio that can be challenged in negotiation with objective data."
+    },
+    {
+      "id": 38,
+      "lever_name": "Factor-Cost Analysis",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 8,
+        "y_supply": 2
+      },
+      "academic_definition": "Factor-cost analysis systematically identifies the input resources required to produce a product or deliver a service—labour, materials, energy, capital, land—quantifies their costs using published or benchmarked factor cost data, and compares these against supplier pricing to expose margins and identify structural cost reduction opportunities. It also enables cross-geographic comparison where factor cost differentials are significant, and identification of specific ingredients or labour categories where costs are misaligned with index movements. In the North Sea drilling case, analysis revealed both high supplier margins and sub-optimal chemical concentrations in products whose complex recipes had previously made pricing opaque.",
+      "strategic_action": "Apply factor-cost analysis to service contracts where the cost structure is deliberately opaque—cleaning, catering, security, or IT managed services. Request that suppliers break their pricing into labour cost, materials and consumables, overhead, and margin components. Benchmark the labour cost component against published wage rates for the relevant job categories in the applicable region (Japan Ministry of Labour statistics for domestic services). Benchmark materials against commodity prices for food ingredients or cleaning chemicals. This deconstructs the black-box pricing these suppliers prefer and creates a transparent negotiation basis. For institutional catering in Japan, knowing the theoretical breakdown of a ¥800 school lunch into its component cost elements gives procurement a defensible anchor for negotiation."
+    },
+    {
+      "id": 39,
+      "lever_name": "Price Benchmark",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 7,
+        "y_supply": 3
+      },
+      "academic_definition": "Price benchmarking is a comprehensive comparison of product prices and contract terms against external market data from comparable organisations, published price surveys, or competitive intelligence, applied to unit prices, price distributions (particularly useful for service categories with skill tiers), or contract conditions including escalation clauses, payment terms, and volume discounts. The JumpStart merger integration case demonstrates how a neutral third party can create a clean-room price comparison between two merging companies against common suppliers before legal merger completion—producing immediate post-merger renegotiation leverage described as requesting a 'wedding gift' from suppliers.",
+      "strategic_action": "Participate in educational procurement benchmarking surveys that publish anonymised price data for common categories—IT hardware, software licences, catering, facility management. Use this data annually to pressure-test incumbents. When external benchmarks show the institution is paying above the median for a category, present the data to the supplier as a structured basis for renegotiation. For software licences, check published government or education-sector framework pricing to compare against the institution's current rate. For a multi-school group considering consolidation, the JumpStart model is directly applicable: create a price comparison of common suppliers across all entities before consolidating contracts, then use the 'best-of-both' benchmark to drive renegotiation across the combined volume."
+    },
+    {
+      "id": 40,
+      "lever_name": "Unbundled Prices",
+      "quadrant": "Leverage Competition",
+      "demand_power": "High",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 8,
+        "y_supply": 3
+      },
+      "academic_definition": "Unbundled prices decompose a total system or service price into its constituent component or process-step costs, creating transparency that enables targeted negotiation on specific cost elements, separate supplier award for individual components, or abandonment of system procurement in favour of direct component sourcing. The FMCG fleet case demonstrates how unbundling vehicle cost, financing, insurance, and management services enabled country-by-country optimisation and identification of a single pan-European fleet management provider—replacing a bundled end-to-end model that had obscured the relative competitive position of each service element for years.",
+      "strategic_action": "For any bundled educational service contract, require suppliers to quote with component-level price transparency as part of the RFP. For an LMS contract: separate software licencing, hosting and infrastructure, implementation, training, and ongoing support into individually priced components. For a catering contract: separate food costs, labour, equipment amortisation, and management fee. For an IT managed service: separate helpdesk, device management, infrastructure, and security components. Use the unbundled view to identify which components are above market and negotiate those specifically, while potentially retaining the bundle for components where the incumbent is competitive. Unbundling a ¥5M annual IT managed service contract into components typically reveals that 20-30% of the cost is in components where the market is substantially cheaper."
+    },
+    {
+      "id": 41,
+      "lever_name": "Visible Process Organisation",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 5,
+        "y_supply": 5
+      },
+      "academic_definition": "Visible process organisation (VPO) is an operational model inspired by NASA's Mission Control that eliminates the black box of operations by permanently co-locating cross-functional decision makers, implementing a continuous dynamic re-planning process with real-time information, establishing rule-based decision protocols for critical situations, and delegating full decision-making authority to the operations team. VPO prevents the dysfunction of sequential planning in departmental silos that causes cascading demand fluctuations, inventory overbuilding, and production losses. The automaker case saved $2.7B/year in uncertainty costs by eliminating homemade bottlenecks through real-time demand-supply coordination.",
+      "strategic_action": "For a multi-campus educational group with shared suppliers and coordinated procurement cycles, implement a VPO-inspired demand planning and coordination process. Key elements: a shared procurement calendar visible to all site managers and the central procurement function; a weekly or fortnightly cross-site demand update to reconcile actual versus planned volumes; real-time visibility of stock levels for shared consumables across campuses; and clear protocols for escalating supply disruptions to a defined decision maker. Even a simple shared dashboard updated weekly produces the core VPO benefit: eliminating the 'demand noise' that causes suppliers to price excessive safety stock into their service contracts and drives reactive emergency procurement at premium prices."
+    },
+    {
+      "id": 42,
+      "lever_name": "Collaborative Capacity Management",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 5,
+        "y_supply": 6
+      },
+      "academic_definition": "Collaborative capacity management establishes a continuous, structured information exchange between buyer and supplier on demand forecasts and production or service capacity, enabling proactive reconciliation rather than reactive firefighting. Four essential elements: internet-based solutions enabling communication of demand and capacities; assurance of critical capacities and simulation of production scenarios; integration of the supplier into the programme planning process; and embedded make-or-buy analytics. The telecommunications case drove a 21% overall cost reduction and 20% supplier rationalisation by creating shared capacity and cost models across 25,000 unique parts and 137 suppliers.",
+      "strategic_action": "For key institutional service suppliers—catering, IT, cleaning, and transport—share annual academic calendar demand forecasts proactively rather than issuing ad-hoc purchase orders. Provide the catering supplier with the full academic year calendar including examination periods, cultural events, international days, and peak enrolment periods so they can plan staffing and ingredient procurement efficiently, reducing their cost base. In exchange, negotiate that this planning benefit translates into price stability or volume discounts. For study-trip travel, share a three-year programme plan with the travel agency to enable advance air and hotel bookings at significantly better pricing than last-minute procurement."
+    },
+    {
+      "id": 43,
+      "lever_name": "Vendor-Managed Inventory",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 5,
+        "y_supply": 7
+      },
+      "academic_definition": "Vendor-managed inventory (VMI) transfers stock management responsibility to the supplier, who receives electronic access to consumption and inventory data and replenishes stock based on agreed minimum and maximum levels and batch sizes. The buyer benefits from reduced working capital, simplified ordering processes, and fewer emergency purchases; the supplier gains planning freedom, more economical production batch sizes, and stronger customer loyalty through embedded process integration. VMI is most suitable for merchandise stocks with predictable, relatively high consumption rates. Seven implementation steps: define parameters; specify pricing; exploit supplier consolidation; share responsibility for process design; introduce KPIs; introduce a forecasting model; and have the supplier buy up existing stock to initiate the programme.",
+      "strategic_action": "Implement VMI arrangements for predictable, high-frequency consumables in educational institutions: laboratory reagents and consumables, stationery and office supplies, catering ingredients, cleaning chemicals, and IT consumables (printer cartridges, batteries, cables). Give the supplier read access to the institution's stock management system or a regularly updated shared inventory spreadsheet, and agree that the supplier replenishes to defined minimum levels on a regular schedule. The white goods manufacturer model—payment only triggered on consumption rather than delivery—eliminates purchase orders, reduces procurement administration, and typically yields 5-15% cost improvement through the supplier's improved batch production and delivery economics."
+    },
+    {
+      "id": 44,
+      "lever_name": "Virtual Inventory Management",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 6,
+        "y_supply": 6
+      },
+      "academic_definition": "Virtual inventory management treats geographically dispersed inventory as if it resides in a single location, optimising the combined stock across the buyer's own sites, supplier warehouses, and goods in transit to minimise total inventory cost while maintaining service levels. It requires IT systems that provide integrated visibility across all inventory locations—or internet-based platform alternatives where systems are incompatible. The Netflix model demonstrates continuous dynamic sorting and reallocation of inventory that eliminates conventional shelving: every day inventory is sorted into 'ship today' and 'scan tomorrow', accelerating throughput and minimising stock-out risk.",
+      "strategic_action": "For a multi-campus educational group managing shared inventory of IT equipment, laboratory supplies, sports equipment, and consumables, implement a virtual inventory approach: a single shared database visible to all campuses showing current stock in real time. When Site A has surplus of a consumable that Site B needs urgently, the system enables internal transfer rather than an emergency external purchase at premium price. This mirrors the Netflix model: a dynamic view of where inventory is across the network and where it is needed, rather than each site independently holding safety stock. For a school group managing ¥17-32M in annual spend across multiple campuses, this approach can reduce aggregate inventory holdings by 15-25% while maintaining or improving service levels."
+    },
+    {
+      "id": 45,
+      "lever_name": "Supplier Tiering",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 5,
+        "y_supply": 8
+      },
+      "academic_definition": "Supplier tiering restructures the supply base by assigning Tier 1 suppliers—capable of managing modules, systems, or sub-supply chains—responsibility for coordinating Tier 2 suppliers, reducing the buyer's direct supplier management burden. It can also operate in reverse: breaking existing Tier 1 relationships to access more competitive Tier 2 suppliers directly. The truck seat case demonstrates how consolidating the seat supplier's own shock absorber procurement through the truck manufacturer's greater buying power produced 80% price reductions for seat components—a mutual benefit that enabled buyer price reductions and improved the supplier's own competitiveness across all customers.",
+      "strategic_action": "In educational facility management, use a Tier 1 integrator—a facilities management company—to coordinate and manage specialist Tier 2 suppliers (cleaning, maintenance, catering, security). This reduces internal procurement management burden while maintaining competitive pressure through the integrator's bundled buying power. In the reverse direction, for a school currently buying a bundled 'managed learning environment' from an IT integrator, break down the system and source hardware, software, and support layers separately to access better Tier 2 pricing—potentially at 20-40% lower total cost. The seat manufacturer case model: identify where a key supplier is itself overpaying for its own inputs due to insufficient buying power, and offer to consolidate that demand through the institution's broader leverage."
+    },
+    {
+      "id": 46,
+      "lever_name": "Value Chain Reconfiguration",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 6,
+        "y_supply": 8
+      },
+      "academic_definition": "Value chain reconfiguration analyses the full value chain from raw materials to end consumer, identifies dependencies between customer-value drivers and each chain segment, allocates costs, distinguishes core from non-core activities, and screens options for internalising, outsourcing, omitting, or leapfrogging each step. The goal: maximum control of key competitive steps with minimum capital ownership. Seven steps: define and weight customer-value drivers; map the detailed value chain; identify driver dependencies; allocate costs; distinguish core and non-core; screen configuration options; choose and implement. The lubricants case demonstrates linear programming to continuously optimise formulation composition as individual chemical prices fluctuate.",
+      "strategic_action": "Map the full value chain of educational service delivery to identify where the institution is paying for unnecessary intermediaries or where internalisation would create strategic advantage. An institution paying a distributor premium for textbooks could potentially access publisher pricing directly by meeting minimum volume thresholds. A school paying a travel agency premium for study trips could build direct relationships with airlines and hotels for predictable annual programme volumes. Eliminating or bypassing unnecessary value-chain steps—as Amazon eliminated retail distribution and Dell eliminated the computer dealer—is directly applicable to educational service procurement where digital delivery has made many traditional distribution intermediaries structurally obsolete."
+    },
+    {
+      "id": 47,
+      "lever_name": "Sustainability Management",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 5,
+        "y_supply": 9
+      },
+      "academic_definition": "Sustainability management integrates economic, ecological, and social criteria into procurement decisions across the entire value creation chain. It goes beyond compliance to monetise externalities—using triple-bottom-line costing to assign monetary values to CO2 emissions, water consumption, labour conditions, and community impact. Leading companies use sustainability criteria in RFI/RFP processes, provide improvement-oriented supplier feedback rather than simply disqualifying underperformers, and use sustainability performance to differentiate supplier relationships. The South American cosmetics case demonstrates using monetised sustainability criteria to drive supplier innovation and attract suppliers who commit to improving their environmental performance to qualify.",
+      "strategic_action": "Embed sustainability criteria into all major educational procurement decisions. Supplier qualification questionnaires should include questions on environmental practices, labour standards, and community impact. For catering procurement, source locally where feasible and require suppliers to demonstrate food waste reduction programmes and responsible sourcing of protein. For IT equipment, include electronic waste disposal and end-of-life recycling responsibilities in the contract with specified targets. For study trips, compare the carbon footprint of travel alternatives and include this in the evaluation criteria alongside cost. ESG commitments are increasingly assessed by international school accreditation bodies and expected by parent communities, creating a reputational dimension that justifies the investment in sustainability procurement processes."
+    },
+    {
+      "id": 48,
+      "lever_name": "Revenue Sharing",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 6,
+        "y_supply": 7
+      },
+      "academic_definition": "Revenue sharing ties supplier compensation to a defined percentage of the buying organisation's revenues, aligning the supplier's financial incentives directly with the buyer's commercial success. It is appropriate when the supplier's product or service contributes materially to the buyer's revenue generation or business success, and when revenue is a transparent and measurable basis for partnership. Either party may initiate: the buyer when it wants exclusive access to an attractive supplier offering; the supplier when launching a new product or service and seeking the buyer as a multiplier in establishing new sales channels. The aluminium smelter energy contract case demonstrates de-risking cost position through a revenue-linked pricing formula viable across commodity price cycles.",
+      "strategic_action": "In educational contexts, revenue sharing is applicable to partnerships with edtech providers, content suppliers, or educational programme partners where the supplier's contribution directly affects enrolment, retention, or tuition revenue. Structure a contract with a language assessment provider such that a portion of their fee is tied to demonstrated student score improvement—aligning their incentive with educational outcomes rather than simply test volume. For a student recruitment partner or educational agent, tie commission to a combination of enrolment volume and three-year student retention rate rather than pure headcount, creating a revenue-sharing model that rewards quality outcomes and discourages practices that inflate enrolment while undermining retention."
+    },
+    {
+      "id": 49,
+      "lever_name": "Supplier Development",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 7,
+        "y_supply": 5
+      },
+      "academic_definition": "Supplier development systematically identifies, qualifies, and cultivates new or underdeveloped suppliers—including existing suppliers entering new product categories—into reliable strategic partners. Four steps: identify categories where development is warranted; profile and prioritise candidate suppliers by potential and readiness; assess and create specific strategies via joint workshops covering gaps, improvement potential, and collaboration readiness; and develop implementation tools including scorecards and performance tracking. Financial commitment may include volume guarantees, know-how sharing, initial price premiums, and training support. Only organisations with genuine demand power can successfully develop new suppliers.",
+      "strategic_action": "An educational group relying on one dominant supplier for a critical category should proactively invest in developing one or two alternative suppliers to create competitive tension over 18-24 months. Example: if a single IT services company manages all school technology, identify and mentor a smaller regional competitor—sharing technical specifications, providing small pilot contracts, and offering structured feedback on their service model. For local SME suppliers serving an international school, providing capability training (billing systems, quality standards, QHSE compliance, English-language reporting) creates a more competitive local supply base, demonstrates corporate social responsibility, and directly strengthens the institution's negotiating position with the incumbent."
+    },
+    {
+      "id": 50,
+      "lever_name": "Total Life-Cycle Concept",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 8,
+        "y_supply": 5
+      },
+      "academic_definition": "The total life-cycle concept pre-defines collaborative milestones across a product's full commercial life—introduction, growth, maturity, saturation, and degeneration phases—and establishes in advance how revenues, upgrade costs, and investment will be allocated between buyer and supplier at each stage. By planning the entire relationship timeline contractually at outset, both parties can invest with clarity about future returns. The B-52 bomber case demonstrates a 70-plus year life-cycle management programme: repeated platform modernisation extended useful life far beyond original design parameters, with successive upgrade cycles planned and contracted in advance.",
+      "strategic_action": "Apply the total life-cycle concept to major educational technology and facility investments. When purchasing a new LMS, specify in the contract the expected 5-7 year lifecycle, planned upgrade milestones, data export rights at each stage, and pricing parameters for future version upgrades. For a campus construction or major refurbishment project, agree with the contractor upfront on the maintenance programme, 5-year and 10-year refurbishment cycles, and their pricing parameters—creating a long-term cost-predictable relationship rather than renegotiating at each maintenance cycle under adverse conditions. For IT hardware, include planned replacement cycle timing and pricing commitments in the original procurement contract to create predictable multi-year budget visibility."
+    },
+    {
+      "id": 51,
+      "lever_name": "Supplier Fitness Program",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 7,
+        "y_supply": 6
+      },
+      "academic_definition": "A supplier fitness program is a structured improvement initiative targeting existing large suppliers to help them eliminate internal weaknesses, reduce their own cost base, and become more competitive—with the buyer sharing in the resulting savings. Unlike supplier development (which builds new or small suppliers), fitness programs focus on improving the cost competitiveness of established partners. The four-phase process: preparation and selection (including sector-specific questionnaires and site visits); opportunity scan (process analysis with a particular focus on procurement and production, identifying cost-cutting levers); implementation (piloted then rolled out); and reporting (continuous monitoring of implementation consistency and results).",
+      "strategic_action": "For an educational institution's major service suppliers—catering, facility management, IT services—offer to conduct a joint cost-efficiency review as a structured value-creation exercise rather than an adversarial renegotiation. Share volume commitments in exchange for transparency into their cost structure and a mutual commitment to pass through identified savings. Example: work with the catering supplier to audit food waste rates, staff scheduling efficiency, and procurement costs for ingredients. Identify waste reduction measures worth 8-12% of contract value, agree to split the savings 50-50, and formalise in a contract amendment. The injection moulding case—identifying a control system improvement that reduced rejects to near zero and reduced prices by 12%—demonstrates that fitness-driven savings often emerge from operational improvements invisible from the outside."
+    },
+    {
+      "id": 52,
+      "lever_name": "Collaborative Cost Reduction",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 8,
+        "y_supply": 6
+      },
+      "academic_definition": "Collaborative cost reduction solicits cost-saving ideas directly from suppliers via standardised proposal forms capturing: description of idea, estimated savings, implementation timing, likelihood of implementation, and effort required. The most promising ideas are evaluated by an interdisciplinary team, developed into implementation plans with clear ownership, and executed with the savings shared between buyer and supplier. The household appliances case generated over 1,000 ideas from 50 suppliers in four weeks, driven by a personal letter from the procurement director, a video message, and a dedicated supplier day. Decisive success factors: ruthless rapid prioritisation and taking firm implementation ownership on both sides.",
+      "strategic_action": "Launch a supplier innovation challenge targeting the institution's top ten suppliers by spend, inviting them to submit cost-reduction proposals via a standardised online form. Frame as a genuine partnership: 'We commit to sharing 50% of any identified and implemented savings with the proposing supplier.' Hold a supplier collaboration day to launch the programme, present current priorities, and provide feedback on previous ideas. For a school group with ¥17-32M in annual spend, even a 5% collaborative cost reduction across the major supplier base represents ¥850K-¥1.6M annually. The household appliances model—1,000 ideas from 50 suppliers in four weeks—demonstrates that structured engagement with a committed management signal produces a disproportionate response from suppliers who have been waiting for a constructive collaboration channel."
+    },
+    {
+      "id": 53,
+      "lever_name": "Project-Based Partnership",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 7,
+        "y_supply": 7
+      },
+      "academic_definition": "A project-based partnership is a time-limited, scope-defined collaborative arrangement between two organisations wanting to leverage complementary capabilities without committing to a permanent long-term alliance. Four success preconditions: (1) clearly defined task and competency distribution; (2) a firm timetable with milestones, buffer times, correction scenarios, exit scenarios, and a winding-up programme; (3) a clearly defined steering organisation with final decision and mediation authority; (4) an explicit agreement on how the project's fruits will be shared. High trust and cooperation are essential despite the limited scope. The exhaust system case shows co-located engineers sharing technical expertise across a full product development lifecycle.",
+      "strategic_action": "Structure major educational facility or technology development initiatives as project-based partnerships rather than conventional procurement contracts. When implementing a new student information system, create a defined 12-month implementation partnership with the vendor—with a joint steering committee, shared milestone ownership, co-located implementation resources, and contractual provisions for what happens if milestones are missed. For a curriculum development project with an external content provider, define the project scope, timeline, quality milestones, IP ownership and sharing, and exit provisions upfront. This model is also appropriate for short-term collaborations with educational technology startups who need a reference implementation partner and are willing to offer preferential pricing in exchange for co-development rights."
+    },
+    {
+      "id": 54,
+      "lever_name": "Value-Based Sourcing",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 7,
+        "y_supply": 8
+      },
+      "academic_definition": "Value-based sourcing shifts the procurement evaluation framework from cost minimisation to total value maximisation—measuring suppliers' contribution to revenue growth, innovation capability, and competitive advantage rather than focusing primarily on unit price. In retail, this means evaluating suppliers on absolute margin per shelf space rather than unit cost. Advanced analytics tools (cited in the book is AIMMS optimisation software) maximise value across multiple dimensions simultaneously: pricing, promotional effectiveness, volume uplifts, brand strength, and assortment constraints. The method recognises that the cheapest supplier is often not the most valuable supplier when the full range of value-creating dimensions is assessed.",
+      "strategic_action": "Apply value-based sourcing to educational partnerships where the supplier's contribution directly affects student outcomes, institutional reputation, or enrolment growth. Evaluate an LMS provider not just on licence cost per user but on student engagement rates, teacher adoption, and measurable correlation with academic outcomes. Evaluate a language assessment partner on score improvement rates, not just test cost per student. Build a value scorecard for key suppliers that captures both cost and outcome metrics, and use this balanced evaluation in renewal negotiations—rewarding suppliers who demonstrably improve outcomes with preferred-supplier status and longer contract terms rather than awarding solely on the lowest-cost alternative. This shifts supplier relationships from adversarial price negotiation to collaborative outcome optimisation."
+    },
+    {
+      "id": 55,
+      "lever_name": "Profit Sharing",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 8,
+        "y_supply": 7
+      },
+      "academic_definition": "Profit sharing involves a supplier participating directly in the buyer's business profit—upside and downside—rather than receiving a fixed procurement price. This is appropriate only when the supplier exercises outstanding influence over the buyer's business success. It requires: a clear definitional agreement on what constitutes 'profit' (given its interpretive ambiguity); mutual trust and financial transparency as prerequisites; and a long-term orientation from both parties. The Pemex-Petrofac case demonstrates a major service provider compensated on an effectively profit-sharing basis, producing 45% production growth in two years by fully aligning contractor incentives with operator outcomes.",
+      "strategic_action": "For educational partnerships where the supplier's performance materially drives institutional financial outcomes, structure compensation with a profit-sharing element. An educational recruitment agent whose work drives tuition revenue could receive a base fee plus a profit-share tied to year-three retention rates—aligning their incentive with long-term institutional health rather than headcount inflation. A school improvement or curriculum consultant whose programme interventions drive measurable enrolment growth could be compensated partly on a revenue-share basis for demonstrable results. Profit sharing requires the supplier to have genuine operational influence over the outcome metric and requires sharing transparent financial data—conditions that limit its applicability but make it highly effective when the conditions are met."
+    },
+    {
+      "id": 56,
+      "lever_name": "Strategic Alliance",
+      "quadrant": "Seek Joint Advantage",
+      "demand_power": "High",
+      "supply_power": "High",
+      "grid_coordinates": {
+        "x_demand": 8,
+        "y_supply": 8
+      },
+      "academic_definition": "A strategic alliance is a permanent, long-term collaborative partnership between two organisations with complementary capabilities, formed when one party lacks the will or capability to internalise a strategic competence or where vertical integration is not feasible. It requires: a clearly defined management model with governance, mutual control, and trust-based openness; effective risk management including provisions to correct course or exit the alliance as market conditions change; careful partner selection with sufficient negotiation time to test compatibility; and ongoing governance that ensures the relationship delivers mutual value over time. The SMART alliance case—six system partners delivering 90%+ of added value in a just-in-time, just-in-sequence coordination model—demonstrates permanent alliance as an alternative to vertical integration.",
+      "strategic_action": "An international educational institution that cannot internally develop the full range of strategic capabilities required—Chinese-language curriculum, specialist STEM laboratory design, technology-enhanced assessment, career counselling networks—should identify strategic alliance partners who complement these gaps rather than procuring services transactionally. A strategic alliance with a leading Japanese university for research collaboration and student pathway programmes, or a technology firm for co-developed educational AI tools, creates mutual strategic value across multiple dimensions. The key distinction from a project partnership: the alliance is intended to be permanent, governance-intensive, and mutually reinforcing across multiple value dimensions—not a single-project collaboration—and must be reviewed annually to confirm it continues to serve both parties' strategic interests."
+    },
+    {
+      "id": 57,
+      "lever_name": "Bundling Across Product Lines",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 3,
+        "y_supply": 1
+      },
+      "academic_definition": "Bundling across product lines aggregates demand for similar components used across multiple distinct product lines into a single consolidated sourcing activity, creating economies of scale on the supplier side and improving pricing through higher per-item volume. True cross-product-line bundling requires a long-term platform strategy defining which components can be standardised across product families. The VW platform strategy is the canonical case: common platform parts (60% of total car cost) shared across Golf, Audi A3, Skoda Octavia, and other models dramatically improved quality, reduced development time by half, and enabled fundamentally better pricing from shared-platform component suppliers.",
+      "strategic_action": "Identify components and services used by multiple departments or campuses that are currently purchased separately without coordination. Common institutional examples: projectors and display hardware used by all classrooms across multiple buildings; Microsoft Office or Google Workspace licences purchased separately by each department; cleaning supplies procured independently by each campus; printed materials produced by different teams from different vendors. Aggregate these requirements into a single consolidated tender, even if specifications differ slightly across users, to capture volume-discount benefits. A school group consolidating IT hardware purchasing across campuses from ad-hoc site-level buying to a single group-level tender with a common approved model list typically achieves 15-25% cost reduction as a direct consequence of volume concentration."
+    },
+    {
+      "id": 58,
+      "lever_name": "Supplier Consolidation",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 4,
+        "y_supply": 1
+      },
+      "academic_definition": "Supplier consolidation eliminates smaller, fragmented suppliers and concentrates volume with fewer, strategically selected vendors to achieve economies of scale, reduce administrative complexity, and improve pricing through higher per-supplier volume. It addresses the common paradox of monopoly dependency for critical items alongside unnecessary complexity for standard items. The procedure: collect data on who buys what from which supplier for at least 80% of spend; leverage competition from existing and new suppliers; negotiate with interested, qualified, and competitive suppliers; choose preferred future suppliers on cogent criteria; and transition to them consistently. The commercial printing case reduced 30 printers to three, saving 30% on printing budget while improving quality consistency.",
+      "strategic_action": "Conduct a supplier count analysis for every major spend category: how many suppliers does the institution use per category, and what is the average spend per supplier? Categories with more than five active suppliers and low per-supplier spend are prime consolidation candidates. Target categories: stationery (consolidate to one or two suppliers); printing (one or two regional suppliers); IT peripherals (one or two qualified vendors); temporary staffing (two or three pre-qualified agencies). The commercial printing case—30 printers to 3, 30% savings, improved quality consistency—is directly replicable for any institution that has allowed departmental autonomy or historical relationships to create an unmanaged, fragmented supplier base where administrative overhead and small-volume price penalties are eroding procurement value."
+    },
+    {
+      "id": 59,
+      "lever_name": "Bundling Across Sites",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 3,
+        "y_supply": 2
+      },
+      "academic_definition": "Bundling across sites aggregates demand from multiple geographically dispersed locations into a single consolidated sourcing event, creating a volume threshold that attracts suppliers who would not respond to any individual site's requirements alone. It requires collecting demand data from all participating sites, harmonising specifications to enable a joint tender, and appointing a lead negotiator—not necessarily the highest-volume site, but the most technically and commercially capable one. The flexible packaging case demonstrates a supplier that would never have engaged with individual sites becoming a major global supply partner once volume was consolidated, delivering 10%+ savings after full logistics costs.",
+      "strategic_action": "For a multi-campus international school group, systematically consolidate purchasing across all sites for any category where total group spend exceeds the threshold to attract premium suppliers. The process: survey all sites on current volumes and specifications for the target category; harmonise specifications where possible; appoint a lead buyer—the most procurement-capable campus manager or a central procurement function; issue a joint tender to suppliers capable of serving multiple sites; negotiate a group-wide master agreement with site-level call-offs. This lever is directly applicable to the multi-campus educational context: a ¥17-32M budget spread across three or four campuses has substantially more leverage when approached as a consolidated group rather than as independent schools, each too small to merit serious supplier attention."
+    },
+    {
+      "id": 60,
+      "lever_name": "Bundling Across Generations",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 4,
+        "y_supply": 2
+      },
+      "academic_definition": "Bundling across generations creates procurement leverage for current-period purchases by offering suppliers binding or non-binding commitments for future-generation business—allowing tooling and development costs to be amortised across multiple project cycles. Even where current demand power is minimal, the prospect of inclusion in future projects produces substantial concessions. The armoured vehicle case achieved an 18% price reduction by presenting a portfolio of future defence programmes to a monopoly engine supplier who had initially refused any concession on current-generation pricing.",
+      "strategic_action": "For an educational institution that replaces or upgrades major equipment and technology on predictable cycles—laptop refresh every three years, classroom AV systems every five, laboratory equipment periodically—explicitly offer the current-generation supplier preferred access to future replacement cycles as part of current-contract negotiations. Structure the offer with performance-based conditions: 'If you meet this generation's quality, service, and pricing commitments, you will be invited to submit a competitive sole-source proposal for the next generation.' This creates a forward-looking bundling incentive that can yield 10-20% price improvement in the current cycle without committing additional budget. The supplier values the future revenue certainty; the institution gains current-cycle savings."
+    },
+    {
+      "id": 61,
+      "lever_name": "Master Data Management",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 3,
+        "y_supply": 3
+      },
+      "academic_definition": "Master data management establishes standardised classification systems for material and supplier data, creates consistent links between master data and ordering systems, and eliminates free-text ordering that prevents spend analysis. It encompasses: a well-structured classification system with clear category boundaries, no catch-all 'Miscellaneous' category, and sustainable logic; standardised material master records with supplier-to-category linkage and electronic catalogue integration; and order entry controls requiring valid category codes rather than free-text descriptions. Without reliable master data, all spend analysis, sourcing strategies, and reported savings are built on unreliable foundations—houses built on sand.",
+      "strategic_action": "Establish a procurement master data taxonomy for the institution that classifies every purchase into a consistent, two-level hierarchical category structure (e.g. IT > Hardware, IT > Software, IT > Services; Facilities > Cleaning, Facilities > Maintenance, Facilities > Energy). Configure the ordering system to require a valid category code before a purchase order can be submitted. Even if the current system is a basic accounting platform, the discipline of consistent category coding applied to every purchase transforms the institution's ability to analyse spend, identify consolidation opportunities, and track savings. The 40-company FMCG case—four months of effort, CEO-level commitment, and weekly progress reporting—demonstrates that data quality is a leadership priority, not a technical task."
+    },
+    {
+      "id": 62,
+      "lever_name": "Cost-Data Mining",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 4,
+        "y_supply": 3
+      },
+      "academic_definition": "Cost-data mining analyses internal procurement data—existing in ERP, accounting, or purchasing systems—to identify inconsistencies, anomalies, and savings opportunities through systematic comparison across multiple dimensions. Analytical angles include: comparing bonus agreements and discount rates between suppliers and categories; comparing payment terms and delivery conditions across suppliers and sites; comparing rejection levels and product service life across suppliers. The corrugated packaging case identified 10-20% price differences for identical products from the same supplier across different European sites—resolved through a single structured supplier confrontation with the comparative data as evidence.",
+      "strategic_action": "Export all purchase order data from the institution's accounting or procurement system and conduct a structured analytical review. Sort by supplier and category. Look for anomalies: is the same product bought at different prices by different campuses from the same supplier? Are payment terms inconsistent across contracts with the same vendor? Are software licences purchased in small quantities at retail price when volume licensing would be cheaper? Are agreed discount rates being applied consistently across all orders? This analysis requires no new data—just systematic application to data the institution already holds. The corrugated packaging case model—comparing pricing for the same product from the same supplier across different sites, then confronting the supplier with the evidence—is exactly replicable for any multi-campus institution with a common supplier base."
+    },
+    {
+      "id": 63,
+      "lever_name": "Spend Transparency",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 3,
+        "y_supply": 4
+      },
+      "academic_definition": "Spend transparency creates a comprehensive, multi-dimensional 'spend cube' that answers the fundamental procurement question: 'Who buys what from which supplier?' across the three axes of location (site or cost centre), product category, and supplier. The cube enables cross-dimensional analysis: identifying bundling potential across sites, comparing supplier counts by category, mapping the proportion of spend in high-cost regions, and tracking compliance with master agreements. Tool complexity ranges from a simple spreadsheet for homogeneous organisations to dynamic analytics platforms updated monthly for complex multi-entity structures. The steel company case demonstrates how a spend cube was the catalyst for a complete procurement organisational transformation.",
+      "strategic_action": "Build a quarterly spend cube for the institution using purchase-order export data, classified by (1) campus or cost centre, (2) product category using the master data taxonomy, and (3) supplier name. A well-structured pivot table in Excel or Google Sheets constitutes a functional spend cube. It reveals: which categories have the most suppliers (consolidation opportunity); which suppliers appear across multiple categories (mega-supplier strategy opportunity); which categories have grown unexplained year-over-year (demand management opportunity); and which sites are buying off-contract at premium prices (compliance management opportunity). For a multi-campus educational group, this is the single most foundational procurement tool—and requires only data that already exists in the accounting system, needing only consistent classification to unlock its analytical value."
+    },
+    {
+      "id": 64,
+      "lever_name": "Standardisation",
+      "quadrant": "Manage Spend",
+      "demand_power": "Low",
+      "supply_power": "Low",
+      "grid_coordinates": {
+        "x_demand": 4,
+        "y_supply": 4
+      },
+      "academic_definition": "Standardisation replaces custom-specified or proprietary parts and services with recognised industrial standards or common equivalents, expanding the eligible supplier pool, increasing per-item volumes for remaining variants, simplifying logistics and maintenance, and reducing specification management cost. Success requires: identifying parts substitutable on functional equivalence criteria; overcoming resistance from technical and operational staff through a portfolio-level business case demonstrating aggregate ROI; and maintaining quality and regulatory compliance throughout the transition. The aviation industry case replaced 70% of 6,000 specially made parts with standard equivalents through a standardisation programme—reducing small-parts material costs by 25%.",
+      "strategic_action": "Conduct a standardisation audit across all major educational supply categories. Target categories: IT hardware (standardise on two or three approved device models across all campuses rather than allowing each department to specify independently); stationery (standardise on a single approved stationery range available through a preferred supplier catalogue); consumables (standardise on generic lab reagents wherever safety requirements permit, rather than branded alternatives); AV equipment (standardise on one or two display and projector models for all classrooms to simplify maintenance, spares holding, and IT configuration). Bundle all standardisation opportunities into a single programme with a consolidated business case—the aviation case model—to achieve an ROI that clearly justifies the implementation effort and overcomes the 'it will take too long to change the drawings' objections that inevitably arise."
+    }
+  ],
+  "srm_segments": [
+    {
+      "segment": "Strategic Partner",
+      "value_potential": "High",
+      "risk_level": "High",
+      "srm_philosophy": "True SRM focus. These suppliers directly impact your core business differentiation and survival. Relationships are managed via executive alignment, joint R&D, and open-book financial collaboration.",
+      "srm_action": "Application (Institutional Collaborations): Treat shared-campus facility partners or key tech vendors as true extensions of the institution. Establish multi-year capacity guarantees, shared KPIs, and regular executive governance meetings to foster trust."
+    },
+    {
+      "segment": "Transactional Supplier",
+      "value_potential": "Low",
+      "risk_level": "Low",
+      "srm_philosophy": "High automation, low interaction. Minimize management overhead. Sourcing focus is entirely on process efficiency and digital transactions.",
+      "srm_action": "Application (Bus Rental/Standard Print): Minimize administrative friction. Move these to an e-procurement catalog or automated booking portal with fixed-rate cards. Zero relationship management required."
+    },
+    {
+    "segment": "Integrate",
+    "cluster": "Critical Cluster",
+    "strategic_potential": "High",
+    "performance_today": "High",
+    "srm_philosophy": "The Integrate model represents the apex of the TrueSRM framework, characterised by a multiyear, differentiated, and comprehensive relationship in which the goals of the two organisations are genuinely aligned and they function as a single extended enterprise. Unlike Influence or Invest, where strong collaboration exists but the parties remain distinct entities, Integrate suppliers and customers act as true co-equal partners: jointly shaping the market, sharing competitive risk, and mutually defining product and service roadmaps. The supplier's performance is flawless and its capabilities hold the key to making the customer a formidable competitor by creating opportunities to grow revenues and profits. Governance demands an executive sponsor on both sides, co-located teams, a jointly authored mission statement, and frequent review cycles to maintain alignment across all functions and hierarchies.",
+    "srm_action": "Designate a mid-senior institutional executive—not the most senior, but highly respected and cross-functionally networked—as the permanent relationship owner for this partner. Co-author a written mission statement and a multi-year roadmap specifying which capabilities, curriculum innovations, or technology platforms will be co-developed exclusively. In an educational context, this might mean a joint curriculum co-development programme with a flagship edtech partner or a shared-data agreement with an assessment technology firm, where the institution's pedagogical expertise and the supplier's platform capabilities create an ecosystem neither could achieve alone. Hold monthly joint steering committee reviews, share forward academic-year demand and roadmap data proactively, and establish explicit financial incentive alignment—for example, revenue-sharing on jointly developed digital learning products—so both parties bear and benefit from outcomes equally."
+  },
+  {
+    "segment": "Influence",
+    "cluster": "Critical Cluster",
+    "strategic_potential": "High",
+    "performance_today": "High",
+    "srm_philosophy": "Influence suppliers deliver near-perfect products or services and possess high strategic potential through their capacity to co-develop innovations; however, unlike Integrate suppliers, they do not favour any single customer and often hold industry-defining positions that make exclusivity structurally impossible or legally prohibited. These suppliers invest heavily in R&D or capital equipment and amortise those costs across scale, meaning they serve multiple—including competing—customers simultaneously. The relationship's value lies not in lock-in but in gaining preferential early access to innovation roadmaps, becoming a launch customer for new offerings, and securing limited time-bound exclusivity on specific product or service features. Mismanagement of this relationship risks alienating a supplier whose capabilities define the industry standard, causing the institution to fall behind competitors who manage the same supplier relationship more skilfully.",
+    "srm_action": "Appoint a cross-functional steering group—drawing from procurement, academic leadership, and IT—to formally synchronise roadmaps with the supplier at least quarterly. In an educational setting, this might apply to a dominant LMS provider, a major examination and assessment platform, or a cloud infrastructure supplier: each defines an industry standard that competitors also access. Negotiate to become a named launch customer or beta-implementation partner for new features—such as AI-powered adaptive learning tools or new reporting modules—in exchange for committing early-adoption volume or providing structured pedagogical feedback that the supplier values as market intelligence. Accept that exclusivity will be limited in duration and scope; the strategic return is first-mover advantage in capability deployment, preferential support SLAs, and a voice in the product development process that competitors who manage the relationship transactionally do not enjoy."
+  },
+  {
+    "segment": "Invest",
+    "cluster": "Critical Cluster",
+    "strategic_potential": "High",
+    "performance_today": "Low",
+    "srm_philosophy": "Invest suppliers carry high strategic potential—offering genuinely innovative or game-changing capabilities that could ultimately reach Integrate status—but currently exhibit persistent performance gaps in areas such as delivery reliability, quality consistency, or operational scalability. The defining characteristic is that the strategic value is real and present, but capability gaps prevent the institution from realising it today. The recommended response is a structured, jointly governed capability-building programme in which both parties commit people, capital, and time to close the performance gap, with both parties sharing explicitly in the resulting returns. The model resembles a corporate engagement: both sides accept risk in exchange for the opportunity to build a differentiated ecosystem, and the supplier must aspire to Integrate status as the programme's terminal objective.",
+    "srm_action": "Establish a joint steering committee with clear milestone-based governance, a transparent performance gap analysis shared at senior-executive level, and dedicated programme managers on both sides. In an educational context, this model is highly relevant for an innovative edtech startup or an early-stage AI-tutoring platform whose technology is genuinely differentiated but whose institutional deployment and SLA reliability are inconsistent: the institution commits implementation resources, user feedback loops, and a volume commitment; the supplier commits engineering resources and a capability-improvement roadmap. Define explicit 90-day improvement targets across the key gap areas, document progress biweekly, and agree upfront on the reward for success—for example, a multi-year contract extension or expanded scope—so the supplier perceives the investment as a viable commercial pathway rather than a compliance burden. Maintain strict up-or-out discipline: if the supplier fails to show trajectory improvement within the agreed timeline, transition to the Develop model or exit the relationship."
+  },
+  {
+    "segment": "Harvest",
+    "cluster": "Ordinaries",
+    "strategic_potential": "Low",
+    "performance_today": "High",
+    "srm_philosophy": "Harvest suppliers are operationally excellent 'unsung heroes' who deliver precisely what the institution requires—reliably, cost-effectively, and without friction—but whose category carries no meaningful strategic potential and offers no pathway to competitive differentiation. Their performance is strong enough that they would be immediately noticed if they failed, yet the nature of their offering means there is no substantive need for the customer to deepen the relationship or drive exclusive innovation from it. Harvest suppliers are acutely aware of their market position and serve a large number of customers simultaneously, valuing the relationship but not overinvesting in it; they expect to compete periodically through tender and regard continued strong performance as the only mechanism for retaining and expanding their share of wallet. The principal management risk with this segment is miscommunication: labelling a Harvest supplier a 'partner' raises inappropriate expectations on both sides, can lead to unjustified pricing premiums, and creates administrative overhead with negligible return.",
+    "srm_action": "Reduce governance to biannual performance reviews and resist any impulse to formalise innovation days, strategic workshops, or executive relationship programmes with these suppliers. In an educational context, Harvest suppliers typically include stationery and office supply distributors, telecommunications providers, general cleaning and waste management contractors, and utility companies—all of whom perform consistently but contribute nothing to pedagogical or institutional competitive advantage. Communicate the relationship's position candidly: acknowledge the supplier's strong operational performance, confirm that continued excellence will be rewarded through contract renewal, and make clear that reduced performance will trigger a competitive re-tender. Periodically use the credible threat of competitive tender to maintain cost discipline and service standards. Where a category manager has over-invested in the relationship—running supplier days, innovation sessions, or executive engagements—scale these back and reallocate those management hours to Critical Cluster suppliers where the return on relationship investment is genuinely transformative."
+  },
+  {
+    "segment": "Sustain",
+    "cluster": "Ordinaries",
+    "strategic_potential": "Medium",
+    "performance_today": "Medium",
+    "srm_philosophy": "Sustain suppliers occupy a position of above-average strategic potential relative to the broader supply base—their products or services are essential to the institution's market position and there is a latent possibility of deeper collaboration—yet their performance is average rather than excellent, and past opportunities to elevate the relationship have yielded only moderate results. They are materially harder to replace than Improve suppliers because of their above-average importance to specific operational or academic functions, which means the institution must invest more carefully in maintaining performance without over-signalling partnership intent. The appropriate disposition is incremental improvement through clearly communicated expectations and periodic structured feedback, nudging performance toward world-class levels when there is no superior Influence supplier covering the same category space, while remaining disciplined about the asymmetry of investment and return.",
+    "srm_action": "Conduct quarterly performance reviews that are genuinely two-way: the supplier leads the agenda with progress updates against a predetermined scorecard, while the institution provides structured feedback on performance against defined criteria and a clear statement of what is required to access additional scope or expanded contracts. In an educational institution, Sustain suppliers typically include major IT platform vendors who deliver functional but undifferentiated service, specialist staffing agencies that provide qualified but not exceptional candidates, or travel and study-trip management companies that execute capably but without innovation. Where no Influence-level competitor exists in the category, actively encourage the Sustain supplier toward world-class performance with specific improvement targets—for example, reducing average IT support resolution time, or improving study-trip itinerary quality scores. Where a superior Influence supplier already covers the same space, calibrate investment accordingly and allow competitive tension to do the work. Never use the word 'partner' with a Sustain supplier; the resulting misalignment of expectations will eventually create commercial friction."
+  },
+  {
+    "segment": "Improve",
+    "cluster": "Ordinaries",
+    "strategic_potential": "Low",
+    "performance_today": "Low",
+    "srm_philosophy": "Improve suppliers represent the largest single population in most organisations' supplier bases: they supply commodity-style products and services that are not core to competitive advantage, and their performance is broadly acceptable but consistently short of strong—characterised by occasional missed deadlines, minor quality shortfalls, or service levels that are tolerable but not impressive. They carry very limited strategic potential and therefore offer no pathway to differentiation. The Improve relationship feels inherently unstable because the customer would readily replace the supplier if performance deteriorated further or if a superior alternative emerged. The management imperative is calibrated candour: communicate performance expectations clearly and directly, facilitate the supplier's path toward Harvest status through unambiguous feedback, and maintain strict proportionality between investment in the relationship and the limited returns it can deliver.",
+    "srm_action": "Hold biannual governance reviews with a candid, structured exchange of performance data and clear expectations—do not allow these meetings to become purely ceremonial. In an educational context, Improve suppliers typically include basic print and reprographics vendors with inconsistent turnaround times, low-tier catering sub-contractors with recurring quality variability, or commodity software tool vendors whose support response is slow. Be explicit with the supplier about its current position and what concrete performance targets it must meet to secure the next contract renewal; vagueness allows the supplier to under-invest in improvement while assuming the relationship is stable. Where the cost and disruption of replacement is proportionate—and there are capable alternatives—be willing to act on the Improve-to-exit transition rather than tolerating chronic under-performance. Do not allocate senior relationship management time to Improve suppliers; a junior procurement officer with a clear performance scorecard and a biannual review calendar is the appropriate governance investment for this segment."
+  },
+  {
+    "segment": "Mitigate",
+    "cluster": "Problematics",
+    "strategic_potential": "Low",
+    "performance_today": "Low",
+    "srm_philosophy": "Mitigate suppliers have low strategic potential and severe, persistent performance shortcomings—in delivery, cost, or quality—that have not been resolved despite prior engagement, creating significant operational downside risk for the institution. Because the supplier's strategic value is low, there is no compelling reason to invest in capability-building; the appropriate posture is an unambiguous 'up-or-out' ultimatum delivered with factual rigour. The relationship demands paradoxical management: even though it is either ending or under existential pressure, the quality of the transition must be maintained at a high level of transparency and professionalism to mitigate the commercial and operational risks of dislocation, to protect the institution's reputation in the supplier market, and to preserve the option of future re-engagement if circumstances change. Suppliers in Mitigate should not remain in the model for more than a few months; protracted management of a deteriorating relationship consumes disproportionate institutional resources without prospect of return.",
+    "srm_action": "Initiate contact with the supplier immediately upon confirming the Mitigate classification—do not wait for a scheduled review cycle. In an educational institution, Mitigate candidates typically include a catering contractor with repeated food safety or quality non-conformances, an IT managed service provider with chronic SLA breaches, or a staffing agency consistently placing unqualified candidates. Communicate the institution's dissatisfaction factually and formally, present a specific and time-bound remediation target, and make clear that failure to improve within that window will trigger replacement. Simultaneously develop and advance a contingency plan—identify and pre-qualify alternative suppliers, assess transition costs and timeline, and map all contractual interdependencies that would complicate exit. If the supplier fails to respond, execute the transition plan professionally: agree a joint handover schedule, involve the incoming supplier in the transition process, and maintain documentary professionalism throughout to protect the institution from reputational exposure in the supplier market and to preserve the possibility of future re-engagement."
+  },
+  {
+    "segment": "Develop",
+    "cluster": "Problematics",
+    "strategic_potential": "Medium",
+    "performance_today": "Low",
+    "srm_philosophy": "Develop suppliers are characterised by medium-to-emerging strategic potential and poor current performance—a combination that places them in the Problematic cluster but distinguishes them sharply from Mitigate suppliers by the presence of genuine, unrealised promise. These are hand-selected suppliers with a demonstrable spark of capability, innovation, or market positioning that the institution has identified as potentially game-changing, but whose operational foundations are insufficiently mature to deliver reliable value today. The management imperative is structured co-investment: the institution commits engineering, quality, or operational resources alongside the supplier to close the performance gap, with the supplier reciprocating by allocating core organisational capacity to the improvement programme. The Develop model is explicitly aspirational—the target state is progression toward the Sustain or eventually the Critical Cluster—and must be governed as a rigorous project with biweekly milestone tracking, cascaded objectives to operational staff, and a clearly communicated business case that motivates the supplier's leadership to prioritise the relationship.",
+    "srm_action": "Convene a cross-functional selection process—drawing from academic, IT, procurement, and operations stakeholders—to identify two to three Develop candidates annually: suppliers whose innovative potential is credible but whose operational delivery is currently unreliable. In an educational context, this might include an early-stage AI tutoring or adaptive assessment platform with genuine pedagogical differentiation but inconsistent uptime and weak data-security governance; a local or regional specialist catering firm with strong culinary innovation but poor food safety management systems; or a novel VR/AR learning content producer with compelling pedagogical outcomes but unreliable content delivery pipelines. Present the selected supplier with a transparent business case—including projected volume commitments, timeline to full deployment, and the commercial opportunity they stand to access upon reaching Sustain status—and mutually agree an improvement plan with clear milestones. Assign a named institutional project lead with technical background to work alongside the supplier's operations team, hold biweekly progress reviews, and communicate any changes to the projected volume or timeline promptly, as the text explicitly warns that market rumours about such changes are damaging to the trust foundation on which Develop depends."
+  },
+  {
+    "segment": "Bail Out",
+    "cluster": "Problematics",
+    "strategic_potential": "High",
+    "performance_today": "Low",
+    "srm_philosophy": "Bail Out is one of the rarest interactions in the TrueSRM framework—shared with Integrate in terms of low supplier population—and is defined by the acute tension between a supplier's outstanding strategic potential and a sudden or chronic performance failure that threatens supply continuity or a critical institutional initiative. The defining characteristic that separates Bail Out from Mitigate is the high strategic value of the relationship: abandoning the supplier would sacrifice a competitive capability that the institution cannot readily replicate elsewhere. The response is the immediate deployment of a cross-functional task force—including internal experts, external specialists, and senior leadership from both parties—operating from the supplier's premises to stabilise performance in real time, governed by a joint steering committee that insulates the task force from commercial disputes and focuses exclusively on the operational fix. The long-term ambition is not replacement but progression: once the immediate crisis is resolved, the supplier should be nurtured toward the Critical Cluster, not discarded.",
+    "srm_action": "Establish an early-warning monitoring protocol for all high-strategic-potential suppliers—tracking performance trend data, financial health indicators, and any signals of organisational instability—so that Bail Out situations are identified at the earliest possible moment rather than at point of crisis. In an educational context, Bail Out scenarios might include: a critical LMS or student information system provider that suffers a data breach, prolonged outage, or key-personnel exodus just before an examination period; an innovative assessment-technology partner whose platform fails during a high-stakes qualification cycle; or a specialist curriculum content provider whose proprietary materials are at risk due to financial distress. Upon triggering the Bail Out, deploy a joint task force to the supplier's operational premises, suspend all commercial and contractual disputes for the duration of the stabilisation phase, and focus exclusively on restoring service continuity. Secure any contractual protections—exclusivity extensions, IP escrow agreements, or preferential pricing in return for the intervention—during the governance process at steering committee level, not within the task force itself. Once stabilised, transition the relationship to a structured Invest or Influence programme to build the resilience that prevented the Bail Out scenario from arising in the first place."
+}
+  
+] 
+}
